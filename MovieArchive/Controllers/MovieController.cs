@@ -126,7 +126,7 @@ namespace MovieArchive.Controllers
             ?? new List<int>();
         }
 
-// Visar filmer som användaren har lagt till i sin att se-lista
+        // Visar filmer som användaren har lagt till i sin att se-lista
         public IActionResult Watchlist()
         {
             var watchlist = GetWatchlist();
